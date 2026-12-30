@@ -27,11 +27,12 @@ K = 'https://www.dengeamerika.com/api/'
 S = 'https://www.dengiamerika.com/api/'
 # (adres, en eski gun, bu akistan en cok, oncelik)
 AKIS = {
- 'en': [(V+'z-bqoyl-vomx-tpertpov', 30, 14, 0), (V+'zbbqovl-vomx-tpeqtpot', 30, 14, 0),
-        (V+'zrbopl-vomx-tpeovm_', 10, 12, 1), (V+'zvgmqil-vomx-tpeumvqm', 10, 6, 2),
-        (V+'zjbovl-vomx-tpebvmr', 7, 5, 3), (V+'zyboql-vomx-tpetvmi', 10, 5, 3),
-        (V+'ztbopl-vomx-tpekvmm', 14, 6, 3), (V+'zyritl-vomx-tpettmq', 14, 5, 3),
-        (V+'zpbovl-vomx-tpe_vmr', 14, 5, 3), (V+'zqboml-vomx-tpeivmy', 5, 5, 4)],
+ # VOA Ingilizce'nin konu bolumleri 2025'ten beri guncellenmiyor; canli olanlar bunlar
+ 'en': [(V+'z-bqoyl-vomx-tpertpov', 30, 14, 0), (V+'zbbqovl-vomx-tpeqtpot', 30, 14, 0),   # Kurtce servisleri
+        (V+'z_roo_l-vomx-tpevtpo_', 30, 9, 1),    # Iran
+        (V+'zorooql-vomx-tpeptpoo', 30, 5, 2), (V+'zqroorl-vomx-tpeitpoq', 30, 5, 2),    # Afganistan
+        (V+'zmroopl-vomx-tpeytpom', 21, 4, 2), (V+'zrrootl-vomx-tpeotpor', 30, 3, 2),    # Rusya, Ukrayna
+        (V, 14, 8, 3), (V+'ziroool-vomx-tpemtpoi', 14, 3, 4), (V+'zprooil-vomx-tpe_tpop', 14, 2, 4)],
  'kmr': [(K+'ztpttl-vomx-tpekjkq', 14, 14, 0), (K+'z-ptml-vomx-tper-ky', 10, 6, 1),
          (K+'zvptvl-vomx-tpeujkr', 10, 5, 1), (K+'zyptyl-vomx-tpetjkt', 10, 4, 2),
          (K+'ziuv_l-vomx-tpemikm', 20, 5, 2), (K+'zqmtvl-vomx-tpei-kr', 5, 5, 3)],
@@ -101,8 +102,9 @@ def sayfa_oku(h):
     par = [temiz(x) for x in re.findall(r'(?is)<p\b[^>]*>(.*?)</p>', ham)]
     par = [p for p in par if len(p) > 25]
     yazar = ' '.join(temiz(x) for x in re.findall(r'(?is)<(?:a|span|li)[^>]+class="[^"]*(?:links__item-link|authors__name|byline)[^"]*"[^>]*>(.*?)</', t)[:4])
-    alt = [temiz(x) for x in re.findall(r'(?is)<figcaption\b.*?</figcaption>|<span[^>]+class="[^"]*caption[^"]*"[^>]*>.*?</span>', t)[:1]]
-    alt = alt[0] if alt else ''
+    k = re.search(r'(?is)<div class="cover-media">.*?</figure>', t)
+    k = re.search(r'(?is)<figcaption\b.*?<span class="caption">(.*?)</span>', k.group(0)) if k else None
+    alt = temiz(k.group(1)) if k else ''
     r = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"|<meta[^>]+content="([^"]+)"[^>]+property="og:image"', t)
     resim = html.unescape(r.group(1) or r.group(2)) if r else ''
     metin = '\n'.join(par)
