@@ -6,8 +6,10 @@ Q={'mardin':'Mardin city|Mardin','diyarbakir':'Diyarbakır walls|Diyarbakır cit
 'pazar':'vegetable market Erbil|Erbil bazaar|bazaar Kurdistan','para':'Iraqi dinar|banknotes','petrol':'pumpjack|oil field','elektrik':'electricity pylons|power lines sunset','hastane':'hospital corridor|hospital ward','bilgisayar':'computer keyboard|computer code screen','muzik':'saz instrument|baglama','spor':'football stadium grass|football pitch','kar':'snow village Turkey|snow mountain Turkey|snow road mountain','sel':'flooded street','mahkeme':'gavel|courtroom','hapis':'barbed wire fence|prison','tir':'trucks border|lorry queue','kamp':'refugee camp Iraq|refugee camp tents','kilise':'church Iraq|Ankawa','gazete':'newspapers','tarla':'wheat field','gemi':'oil tanker','ucak':'airplane landing sunset|airport'}
 HATA=[]; os.makedirs('bak',exist_ok=True); M=json.load(open('bak/meta.json')); M={k:v for k,v in M.items() if isinstance(v,list) and v}
 IYI=re.compile(r'^(cc0|public domain|pd|cc by( |-sa )[\d.]+|cc by-sa|cc by [\d.]+)',re.I)
+BAS=time.time()
 for k,q in Q.items():
-    if k in M: continue
+    if k in M or time.time()-BAS>660: continue
+    time.sleep(8)
     try:
       L=[]
       for sq in q.split('|'):
@@ -15,11 +17,11 @@ for k,q in Q.items():
         u='https://commons.wikimedia.org/w/api.php?'+urllib.parse.urlencode({'action':'query','format':'json','generator':'search','gsrsearch':'filetype:bitmap '+sq,'gsrnamespace':6,'gsrlimit':50,'prop':'imageinfo','iiprop':'url|extmetadata|size|mime','iiurlwidth':330})
         h.urllib.request  # ayni modul
         r=h.urllib.request.Request(u,headers={'User-Agent':h.UA}); j={}
-        for de in range(5):
+        for de in range(2):
             try: j=json.load(h.urllib.request.urlopen(r,timeout=40))
             except Exception as e: j={'error':repr(e)[:100]}
             if 'query' in j: break
-            HATA.append([k,sq,str(j)[:200]]); time.sleep(6+6*de)
+            HATA.append([k,sq,str(j)[:200]]); time.sleep(20)
         time.sleep(1)
         for p in sorted(j.get('query',{}).get('pages',{}).values(),key=lambda p:p['index']):
             i=p['imageinfo'][0]; e=i.get('extmetadata',{}); g=lambda a:h.temiz(str(e.get(a,{}).get('value','')))
