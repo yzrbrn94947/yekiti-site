@@ -132,9 +132,10 @@ Rules:
 Also give:
 - "konu": one of {konu}.
 - "orgut": true if an armed organisation (PKK, YPG, ISIS, Hamas, Hezbollah, a militia or a similar group) is the main subject of the story or if the PKK or Öcalan is mentioned at all, otherwise false.
+- "foto": the archive photo that fits the story best, one key from this list: {foto}. Prefer the city or place where the story happens, then the topic. Use "" if nothing really fits.
 - "uygun": false if this is not a real news story (a programme notice, a gallery, an advertisement, an opinion column), otherwise true.
 
-Return only JSON: {{"konu":"...","orgut":false,"uygun":true,"d":{{"<language code>":{{"b":"...","o":"...","m":"..."}}}}}} with the language codes {kodlar}.
+Return only JSON: {{"konu":"...","orgut":false,"foto":"...","uygun":true,"d":{{"<language code>":{{"b":"...","o":"...","m":"..."}}}}}} with the language codes {kodlar}.
 
 <<<STORY
 Title: {bas}
@@ -142,10 +143,15 @@ Date: {ts}
 {metin}
 STORY>>>"""
 
+FOTO_AD = {'erbil':'Erbil','kerkuk':'Kirkuk','duhok':'Duhok','koya':'Koya town, Kurdistan Region','suleymaniye':'Sulaymaniyah','mardin':'Mardin','diyarbakir':'Diyarbakir','musul':'Mosul','bagdat':'Baghdad, Iraq in general','basra':'Basra, Gulf waters','tahran':'Tehran, Iran in general','evin':'Evin district of Tehran (Evin prison stories)','iran':'street in Tehran, daily life in Iran','kabil':'Kabul, Afghanistan in general','afgan':'Bamyan, rural Afghanistan','afganpazar':'market in Kabul, Afghan economy','suriye':'covered market in Syria, Syrian economy','sam':'Damascus, Syria in general','halep':'Aleppo','kamisli':'Qamishli, Syrian Kurds','haseke':'Hasakah','afrin':'Afrin','ankara':'Turkish parliament, Turkish politics','istanbul':'Istanbul','moskova':'Moscow, Russia','washington':'White House, US president','kongre':'US Congress','bm':'United Nations','londra':'London, British politics','bruksel':'European Union','gazze':'Gaza','kuba':'Cuba','seul':'South Korea','pekin':'China','hongkong':'Hong Kong','cip':'computer chips, technology','pazar':'market in Erbil, food prices','okul':'school, education','mahkeme':'court, trial, prison sentence','kamp':'refugee or displacement camp','petrol':'oil','elektrik':'electricity, energy','hastane':'hospital, health','kar':'snow, winter','kuraklik':'drought, water shortage','spor':'football, sport','muzik':'music, culture','tir':'border crossing, trade, trucks'}
+def foto_sec(k, no):
+    L = yukle('foto.json', {}).get(k) or []
+    x = L[int(no) % len(L)] if L else None
+    return {'r': x['f'], 'ra': x['a'], 'rs': x['s']} if x else {}
 class Doldu(Exception): pass
 def gemini(h, metin):
     dl = DILLER[h['dil']]
-    komut = KOMUT.format(diller=', '.join('%s = %s' % (k, AD[k]) for k in dl), konu=', '.join(KONU), kodlar=', '.join(dl), bas=h['bas'], ts=h['ts'][:10], metin=metin[:14000])
+    komut = KOMUT.format(diller=', '.join('%s = %s' % (k, AD[k]) for k in dl), konu=', '.join(KONU), foto='; '.join('%s = %s' % x for x in FOTO_AD.items()), kodlar=', '.join(dl), bas=h['bas'], ts=h['ts'][:10], metin=metin[:14000])
     govde = json.dumps({'contents': [{'role': 'user', 'parts': [{'text': komut}]}],
         'generationConfig': {'temperature': 0.2, 'responseMimeType': 'application/json'}}).encode()
     son = None
@@ -215,7 +221,9 @@ def main():
         yeni += 1
         if not c.get('uygun', True): depo[h['id']] = {'yok': 'uygun', 'ts': h['ts']}; continue
         depo[h['id']] = {'ts': h['ts'], 'dil': h['dil'], 'url': h['url'], 'konu': c['konu'], 'd': {k: c['d'][k] for k in DILLER[h['dil']]},
-            'org': bool(c.get('orgut')) or bool(ORGUT.search(h['bas'] + ' ' + s['metin'])), 'r': resim_indir(h, s['resim']) if s['resim'] else ''}
+            'org': bool(c.get('orgut')) or bool(ORGUT.search(h['bas'] + ' ' + s['metin']))}
+        rf = resim_indir(h, s['resim']) if s['resim'] else ''
+        depo[h['id']].update({'r': rf, 'ra': 'VOA', 'rs': h['url']} if rf else foto_sec(c.get('foto', ''), h['id']))
         time.sleep(5)
     # 45 gunden eskiyi at, silinenleri cikar
     sinir = (simdi - dt.timedelta(days=45)).strftime('%Y-%m-%d')
@@ -228,7 +236,7 @@ def main():
             L = []
             for k, v in iyi:
                 if dil in v['d'] and sec(v) and len(L) < EN_COK:
-                    L.append(dict(id=k, ts=v['ts'], u=v['url'], k=v['konu'], r=v['r'], **v['d'][dil])); kullanilan.add(k)
+                    L.append(dict(id=k, ts=v['ts'], u=v['url'], k=v['konu'], **{q: v[q] for q in ('r', 'ra', 'rs') if v.get(q)}, **v['d'][dil])); kullanilan.add(k)
             kaydet(ad + '.json', {'g': simdi.strftime('%Y-%m-%dT%H:%M:%SZ'), 'h': L}); yaz('dosya', ad, len(L))
         dosya('tr-tr', 'tr', lambda v: v['dil'] == 'en' and not v['org'])
         for d in ('tr', 'kmr', 'ckb', 'de', 'nl'): dosya(d, d, lambda v: True)

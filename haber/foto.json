@@ -1,0 +1,518 @@
+{
+"erbil": [
+{
+"f": "foto/erbil-1.jpg",
+"a": "Waleed Abraham / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:ERBIL_CASTLE.jpg",
+"t": "ERBIL CASTLE.jpg"
+},
+{
+"f": "foto/erbil-2.jpg",
+"a": "Rawen pasha / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Erbil_Citadel_and_Machko_tea_house.jpg",
+"t": "Erbil Citadel and Machko tea house.jpg"
+}
+],
+"kerkuk": [
+{
+"f": "foto/kerkuk-1.jpg",
+"a": "Enasiqph / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:View_of_the_surroundings_of_Kirkuk_Citadel_and_the_Citadel_Market.jpg",
+"t": "View of the surroundings of Kirkuk Citadel and the Citadel Market.jpg"
+},
+{
+"f": "foto/kerkuk-2.jpg",
+"a": "Enasiqph / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Kirkuk_Citadel,_Kirkuk,_Iraq.jpg",
+"t": "Aerial view of Kirkuk Citadel, Kirkuk, Iraq.jpg"
+}
+],
+"duhok": [
+{
+"f": "foto/duhok-1.jpg",
+"a": "Khoshhat / Wikimedia, CC BY 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Duhok_02.jpg",
+"t": "Duhok 02.jpg"
+}
+],
+"koya": [
+{
+"f": "foto/koya-1.jpg",
+"a": "Zaxo / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Koya2011.jpg",
+"t": "Koya2011.jpg"
+},
+{
+"f": "foto/koya-2.jpg",
+"a": "Zaxo / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:C_(356).jpg",
+"t": "C (356).jpg"
+}
+],
+"suleymaniye": [
+{
+"f": "foto/suleymaniye-1.jpg",
+"a": "Paywand yassin / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Slemanijpg.jpg",
+"t": "Slemanijpg.jpg"
+},
+{
+"f": "foto/suleymaniye-2.jpg",
+"a": "هاوبەشی مامە دارا / Wikimedia, CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Sulaymaniyah,_Iraq_-_panoramio_(7).jpg",
+"t": "Sulaymaniyah, Iraq - panoramio (7).jpg"
+}
+],
+"mardin": [
+{
+"f": "foto/mardin-1.jpg",
+"a": "R Prazeres / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Mardin_Ulu_Cami_DSCF0910.jpg",
+"t": "Mardin Ulu Cami DSCF0910.jpg"
+},
+{
+"f": "foto/mardin-2.jpg",
+"a": "Abdullah Alzowiny / Wikimedia, CC BY 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%AF%D9%8A%D9%86%D9%87_%D9%85%D8%A7%D8%B1%D8%AF%D9%8A%D9%86_%D8%A7%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%A9.jpg",
+"t": "مدينه ماردين التركية.jpg"
+}
+],
+"diyarbakir": [
+{
+"f": "foto/diyarbakir-1.jpg",
+"a": "Radosław Botev / Wikimedia, CC BY 3.0 pl",
+"s": "https://commons.wikimedia.org/wiki/File:City_walls_in_Diyarbak%C4%B1r_(7).jpg",
+"t": "City walls in Diyarbakır (7).jpg"
+},
+{
+"f": "foto/diyarbakir-2.jpg",
+"a": "Radosław Botev / Wikimedia, CC BY 3.0 pl",
+"s": "https://commons.wikimedia.org/wiki/File:City_walls_in_Diyarbak%C4%B1r_(5).jpg",
+"t": "City walls in Diyarbakır (5).jpg"
+}
+],
+"musul": [
+{
+"f": "foto/musul-1.jpg",
+"a": "Levi Clancy / Wikimedia, CC0",
+"s": "https://commons.wikimedia.org/wiki/File:Views_of_the_old_city_of_Mosul_along_the_river_Tiger,_in_summer_of_2019_after_war_with_the_Islamic_State_09.jpg",
+"t": "Views of the old city of Mosul along the river Tiger, in summer of 2019 after war with the Islamic State 09.jpg"
+},
+{
+"f": "foto/musul-2.jpg",
+"a": "Levi Clancy / Wikimedia, CC0",
+"s": "https://commons.wikimedia.org/wiki/File:Views_of_the_old_city_of_Mosul_along_the_river_Tiger,_in_summer_of_2019_after_war_with_the_Islamic_State_08.jpg",
+"t": "Views of the old city of Mosul along the river Tiger, in summer of 2019 after war with the Islamic State 08.jpg"
+}
+],
+"bagdat": [
+{
+"f": "foto/bagdat-1.jpg",
+"a": "Kushared (Mohammed Sardar) / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Tigris,_Baghdad.jpg",
+"t": "Tigris, Baghdad.jpg"
+}
+],
+"basra": [
+{
+"f": "foto/basra-1.jpg",
+"a": "Naseem95yak / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Basra,Shatt-Al-Arab.jpg",
+"t": "Basra,Shatt-Al-Arab.jpg"
+}
+],
+"tahran": [
+{
+"f": "foto/tahran-1.jpg",
+"a": "REZA GHANBARZADEH / Wikimedia, CC0",
+"s": "https://commons.wikimedia.org/wiki/File:Tehran_is_the_capital_city_of_Iran,.jpg",
+"t": "Tehran is the capital city of Iran,.jpg"
+}
+],
+"evin": [
+{
+"f": "foto/evin-1.jpg",
+"a": "یوسف سعادت / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Evin,_Tehran,_Iran_-_panoramio_(4).jpg",
+"t": "Evin, Tehran, Iran - panoramio (4).jpg"
+}
+],
+"iran": [
+{
+"f": "foto/iran-1.jpg",
+"a": "Ivan Mlinaric / Wikimedia, CC BY 2.0",
+"s": "https://commons.wikimedia.org/wiki/File:AmirKabir_street_in_Tehran.jpg",
+"t": "AmirKabir street in Tehran.jpg"
+}
+],
+"kabil": [
+{
+"f": "foto/kabil-1.jpg",
+"a": "Olgamielnikiewicz / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Stolica_Afganistanu_Kabul_w_2009_roku_02.jpg",
+"t": "Stolica Afganistanu Kabul w 2009 roku 02.jpg"
+},
+{
+"f": "foto/kabil-2.jpg",
+"a": "Olgamielnikiewicz / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Stolica_Afganistanu_Kabul_w_2009_roku.jpg",
+"t": "Stolica Afganistanu Kabul w 2009 roku.jpg"
+}
+],
+"afgan": [
+{
+"f": "foto/afgan-1.jpg",
+"a": "EFarid / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:02-_Gholghola_Mountains.jpg",
+"t": "02- Gholghola Mountains.jpg"
+}
+],
+"afganpazar": [
+{
+"f": "foto/afganpazar-1.jpg",
+"a": "Hogai Aryoubi / Wikimedia, kamu malı",
+"s": "https://commons.wikimedia.org/wiki/File:Busy_market_in_Kabul.jpg",
+"t": "Busy market in Kabul.jpg"
+},
+{
+"f": "foto/afganpazar-2.jpg",
+"a": "Scott Clarkson / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Reduced_size_Kabul_16x22_FP.jpg",
+"t": "Reduced size Kabul 16x22 FP.jpg"
+}
+],
+"suriye": [
+{
+"f": "foto/suriye-1.jpg",
+"a": "Bernard Gagnon / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Al-Hamidiyah_Souq_02.jpg",
+"t": "Al-Hamidiyah Souq 02.jpg"
+},
+{
+"f": "foto/suriye-2.jpg",
+"a": "James Gordon / Wikimedia, CC BY 2.0",
+"s": "https://commons.wikimedia.org/wiki/File:Ancient_covered_souq,_Aleppo,_Syria_-_1.jpg",
+"t": "Ancient covered souq, Aleppo, Syria - 1.jpg"
+}
+],
+"sam": [
+{
+"f": "foto/sam-1.jpg",
+"a": "Bernard Gagnon / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:View_of_Damascus_01.jpg",
+"t": "View of Damascus 01.jpg"
+},
+{
+"f": "foto/sam-2.jpg",
+"a": "Vyacheslav Argenberg / Wikimedia, CC BY 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Syria,_Panorama_of_Damascus_city.jpg",
+"t": "Syria, Panorama of Damascus city.jpg"
+}
+],
+"halep": [
+{
+"f": "foto/halep-1.jpg",
+"a": "Memorino / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Citadel_of_Aleppo.jpg",
+"t": "Citadel of Aleppo.jpg"
+},
+{
+"f": "foto/halep-2.jpg",
+"a": "Bernard Gagnon / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_06_-_Inner_gate.jpg",
+"t": "Aleppo Citadel 06 - Inner gate.jpg"
+}
+],
+"kamisli": [
+{
+"f": "foto/kamisli-1.jpg",
+"a": "Bertramz / Wikimedia, CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Qamishli,hotels.jpg",
+"t": "Qamishli,hotels.jpg"
+},
+{
+"f": "foto/kamisli-2.jpg",
+"a": "Bertramz / Wikimedia, CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Qamishli,east.jpg",
+"t": "Qamishli,east.jpg"
+}
+],
+"haseke": [
+{
+"f": "foto/haseke-1.jpg",
+"a": "haitham alfalah / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Tal_hajar_Quarter_in_AL-Hasakah.JPG",
+"t": "Tal hajar Quarter in AL-Hasakah.JPG"
+},
+{
+"f": "foto/haseke-2.jpg",
+"a": "Bertramz / Wikimedia, CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Assyrian_Church_of_the_East_parish_in_al-Hasakah.jpg",
+"t": "Assyrian Church of the East parish in al-Hasakah.jpg"
+}
+],
+"afrin": [
+{
+"f": "foto/afrin-1.jpg",
+"a": "Bertramz / Wikimedia, CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Afrin,south.jpg",
+"t": "Afrin,south.jpg"
+},
+{
+"f": "foto/afrin-2.jpg",
+"a": "ROBER LOOK / Wikimedia, CC BY 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:AFRIN_-GULIY_SOHREN_-_panoramio.jpg",
+"t": "AFRIN -GULIY SOHREN - panoramio.jpg"
+}
+],
+"ankara": [
+{
+"f": "foto/ankara-1.jpg",
+"a": "Yildiz Yazicioglu (VOA) / Wikimedia, kamu malı",
+"s": "https://commons.wikimedia.org/wiki/File:Turkish_parliament_after_COVID-19_hiatus.jpg",
+"t": "Turkish parliament after COVID-19 hiatus.jpg"
+}
+],
+"istanbul": [
+{
+"f": "foto/istanbul-1.jpg",
+"a": "Moonik / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Sultanahmet_ferry_on_the_Bosphorus_in_Istanbul,_Turkey_001.jpg",
+"t": "Sultanahmet ferry on the Bosphorus in Istanbul, Turkey 001.jpg"
+}
+],
+"moskova": [
+{
+"f": "foto/moskova-1.jpg",
+"a": "Alexxx1979 / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Moscow._Moskva_river._Kremlin_P8090112_2750.jpg",
+"t": "Moscow. Moskva river. Kremlin P8090112 2750.jpg"
+},
+{
+"f": "foto/moskova-2.jpg",
+"a": "Alexxx1979 / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Moscow._Kremlin_P5162617_2600.jpg",
+"t": "Moscow. Kremlin P5162617 2600.jpg"
+}
+],
+"washington": [
+{
+"f": "foto/washington-1.jpg",
+"a": "Matt H. Wade / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacade.JPG",
+"t": "WhiteHouseSouthFacade.JPG"
+}
+],
+"kongre": [
+{
+"f": "foto/kongre-1.jpg",
+"a": "Martin Falbisoner / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+"t": "US Capitol west side.JPG"
+},
+{
+"f": "foto/kongre-2.jpg",
+"a": "Martin Falbisoner / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+"t": "Capitol at Dusk 2.jpg"
+}
+],
+"bm": [
+{
+"f": "foto/bm-1.jpg",
+"a": "Diplomatic Security Service / Wikimedia, kamu malı",
+"s": "https://commons.wikimedia.org/wiki/File:Diplomatic_Security_Service_(DSS)_special_agents_prepare_for_the_78th_United_Nations_General_Assembly_in_New_York_City,_September_2023_16.jpg",
+"t": "Diplomatic Security Service (DSS) special agents prepare for the 78th United Nations General Assembly in New York City, September 2023 16.jpg"
+},
+{
+"f": "foto/bm-2.jpg",
+"a": "diego_cue / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Where_are_the_flags%5E%5E%5E_United_Nations_Building_-_New_York_-_NYC_-_USA_-_panoramio.jpg",
+"t": "Where are the flags^^^ United Nations Building - New York - NYC - USA - panoramio.jpg"
+}
+],
+"londra": [
+{
+"f": "foto/londra-1.jpg",
+"a": "Mike Peel / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:At_London_2025_566_-_Westminster_Bridge_with_Palace_of_Westminster_.jpg",
+"t": "At London 2025 566 - Westminster Bridge with Palace of Westminster .jpg"
+}
+],
+"bruksel": [
+{
+"f": "foto/bruksel-1.jpg",
+"a": "Fred Romero / Wikimedia, CC BY 2.0",
+"s": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23191436909).jpg",
+"t": "Bruxelles - Commission Européenne Berlaymont (23191436909).jpg"
+}
+],
+"gazze": [
+{
+"f": "foto/gazze-1.jpg",
+"a": "WAFA / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Damage_in_Gaza_Strip_during_the_October_2023_-_29.jpg",
+"t": "Damage in Gaza Strip during the October 2023 - 29.jpg"
+}
+],
+"kuba": [
+{
+"f": "foto/kuba-1.jpg",
+"a": "Ezarate / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg",
+"t": "AvMalecon-LaHabanaCuba-04735.jpg"
+}
+],
+"seul": [
+{
+"f": "foto/seul-1.jpg",
+"a": "Laurie Nevay / Wikimedia, CC BY-SA 2.0",
+"s": "https://commons.wikimedia.org/wiki/File:Skyline_view_from_Seoul_City_(South_Korea).jpg",
+"t": "Skyline view from Seoul City (South Korea).jpg"
+}
+],
+"pekin": [
+{
+"f": "foto/pekin-1.jpg",
+"a": "Charlie fong 冯成 / Wikimedia, kamu malı",
+"s": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E5%AE%89%E9%97%A8%E5%A4%9C%E6%99%AF.jpg",
+"t": "天安门夜景.jpg"
+}
+],
+"hongkong": [
+{
+"f": "foto/hongkong-1.jpg",
+"a": "WiNG / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
+"t": "Hong Kong Island Skyline 2009.jpg"
+}
+],
+"cip": [
+{
+"f": "foto/cip-1.jpg",
+"a": "DrHughManning / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Diffracted_Light_Spectrum_on_Patterned_Silicon_Wafer.jpg",
+"t": "Diffracted Light Spectrum on Patterned Silicon Wafer.jpg"
+}
+],
+"pazar": [
+{
+"f": "foto/pazar-1.jpg",
+"a": "Levi Clancy / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Views_around_Teyrawa_Bazaar_in_Erbil_01.jpg",
+"t": "Views around Teyrawa Bazaar in Erbil 01.jpg"
+}
+],
+"okul": [
+{
+"f": "foto/okul-1.jpg",
+"a": "Escuela16de17 / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:3A_665.jpg",
+"t": "3A 665.jpg"
+},
+{
+"f": "foto/okul-2.jpg",
+"a": "Anthony J. Bentley / Wikimedia, kamu malı",
+"s": "https://commons.wikimedia.org/wiki/File:Blackboards_%E2%80%93_UNM_Astrophysics.JPG",
+"t": "Blackboards – UNM Astrophysics.JPG"
+}
+],
+"mahkeme": [
+{
+"f": "foto/mahkeme-1.jpg",
+"a": "Anoko / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Voorzittershamer.jpg",
+"t": "Voorzittershamer.jpg"
+},
+{
+"f": "foto/mahkeme-2.jpg",
+"a": "Blogtrepreneur / Wikimedia, CC BY 2.0",
+"s": "https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg",
+"t": "Legal Gavel (27571702173).jpg"
+}
+],
+"kamp": [
+{
+"f": "foto/kamp-1.jpg",
+"a": "Mstyslav Chernov / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Khazer_camp_scape.Khazar_frontline_camp._Northern_Iraq,_Western_Asia._21_November,_2016.jpg",
+"t": "Khazer camp scape.Khazar frontline camp. Northern Iraq, Western Asia. 21 November, 2016.jpg"
+}
+],
+"petrol": [
+{
+"f": "foto/petrol-1.jpg",
+"a": "TurnOnTheNight / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Pumpjack_at_Sahuan_Donglu_20240427095807.jpg",
+"t": "Pumpjack at Sahuan Donglu 20240427095807.jpg"
+},
+{
+"f": "foto/petrol-2.jpg",
+"a": "Quintin Soloviev / Wikimedia, CC BY 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+"t": "Oil pumpjack in the Permian Basin.jpg"
+}
+],
+"elektrik": [
+{
+"f": "foto/elektrik-1.jpg",
+"a": "Matthew T Rader / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Transmission_towers_at_sunset_in_East_Texas.jpg",
+"t": "Transmission towers at sunset in East Texas.jpg"
+},
+{
+"f": "foto/elektrik-2.jpg",
+"a": "Novoklimov / Wikimedia, CC BY 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_sunset_02.jpg",
+"t": "Electricity pylons, sunset 02.jpg"
+}
+],
+"hastane": [
+{
+"f": "foto/hastane-1.jpg",
+"a": "Wnkwdy / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Sanfine_International_Hospital_Ward_01.jpg",
+"t": "Sanfine International Hospital Ward 01.jpg"
+}
+],
+"kar": [
+{
+"f": "foto/kar-1.jpg",
+"a": "روتانا / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Uludag_mountain,_Bursa_Snow_4.jpg",
+"t": "Uludag mountain, Bursa Snow 4.jpg"
+}
+],
+"kuraklik": [
+{
+"f": "foto/kuraklik-1.jpg",
+"a": "Hydrosami / Wikimedia, CC BY-SA 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Drought_land_dry_mud_BOUHANIFIA_Algeria.jpg",
+"t": "Drought land dry mud BOUHANIFIA Algeria.jpg"
+}
+],
+"spor": [
+{
+"f": "foto/spor-1.jpg",
+"a": "Times / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Olympic_stadium_football_field.JPG",
+"t": "Olympic stadium football field.JPG"
+}
+],
+"muzik": [
+{
+"f": "foto/muzik-1.jpg",
+"a": "Tcanyon / Wikimedia, CC BY 4.0",
+"s": "https://commons.wikimedia.org/wiki/File:Long-Neck_Ba%C4%9Flama_saz_reverse.jpg",
+"t": "Long-Neck Bağlama saz reverse.jpg"
+}
+],
+"tir": [
+{
+"f": "foto/tir-1.jpg",
+"a": "Ekabhishek / Wikimedia, CC BY-SA 3.0",
+"s": "https://commons.wikimedia.org/wiki/File:Trucks_on_NH3,_waiting_to_cross_Wagah_border.jpg",
+"t": "Trucks on NH3, waiting to cross Wagah border.jpg"
+}
+]
+}
