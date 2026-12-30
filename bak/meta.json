@@ -1,5 +1,4 @@
 {
-"van": [],
 "erbil": [
 {
 "t": "File:The citadel at the city center of Erbil, capital of the Kurdistan Region of Iraq 03.jpg",
@@ -147,7 +146,6 @@
 "h": 2000
 }
 ],
-"halep": [],
 "musul": [
 {
 "t": "File:Views of the old city of Mosul along the river Tiger, in summer of 2019 after war with the Islamic State 08.jpg",
@@ -1544,7 +1542,6 @@
 "h": 3000
 }
 ],
-"suleymaniye": [],
 "duhok": [
 {
 "t": "File:Gali from top of Duhok Dam.jpg",
@@ -1725,9 +1722,6 @@
 "h": 4000
 }
 ],
-"lales": [],
-"kamisli": [],
-"kobani": [],
 "afrin": [
 {
 "t": "File:Afrin,south.jpg",
@@ -1908,7 +1902,6 @@
 "h": 2448
 }
 ],
-"sam": [],
 "suriye": [
 {
 "t": "File:Souq in Syria 1.jpg",
@@ -2269,7 +2262,6 @@
 "h": 1728
 }
 ],
-"iran": [],
 "kabil": [
 {
 "t": "File:Kabul TV Hill view.jpg",
@@ -2540,10 +2532,6 @@
 "h": 3000
 }
 ],
-"kiev": [],
-"washington": [],
-"kongre": [],
-"newyork": [],
 "gazze": [
 {
 "t": "File:Damage in Gaza Strip during the October 2023 - 29.jpg",
@@ -2634,7 +2622,6 @@
 "h": 1515
 }
 ],
-"hongkong": [],
 "kore": [
 {
 "t": "File:Pyongyang Restaurant in Phnom Penh.jpg",
@@ -2725,8 +2712,6 @@
 "h": 1120
 }
 ],
-"londra": [],
-"bruksel": [],
 "kuba": [
 {
 "t": "File:AvMalecon-LaHabanaCuba-04735.jpg",
@@ -2997,10 +2982,6 @@
 "h": 3300
 }
 ],
-"petrol": [],
-"elektrik": [],
-"hastane": [],
-"bilgisayar": [],
 "muzik": [
 {
 "t": "File:Saz musical instrument.jpg",
@@ -3271,7 +3252,6 @@
 "h": 2997
 }
 ],
-"sel": [],
 "mahkeme": [
 {
 "t": "File:Legal Gavel (27571702173).jpg",
@@ -3452,7 +3432,6 @@
 "h": 2338
 }
 ],
-"kilise": [],
 "gazete": [
 {
 "t": "File:10-04-2010 in Warsaw.jpg",
@@ -3543,7 +3522,1358 @@
 "h": 3648
 }
 ],
-"tarla": [],
-"gemi": [],
-"ucak": []
+"van": [],
+"suleymaniye": [
+{
+"t": "File:Sulaymaniyah, Iraq - panoramio (7).jpg",
+"lis": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"yazar": "هاوبەشی مامە دارا",
+"tarih": "Taken on 1 January 2",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Sulaymaniyah,_Iraq_-_panoramio_(7).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Sulaymaniyah%2C_Iraq_-_panoramio_%287%29.jpg/330px-Sulaymaniyah%2C_Iraq_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+},
+{
+"t": "File:Kingdom of Kurdistan.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Zamand Karim",
+"tarih": "2023-10-25",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Kingdom_of_Kurdistan.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Kingdom_of_Kurdistan.jpg/330px-Kingdom_of_Kurdistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+},
+{
+"t": "File:Slemanijpg.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Paywand yassin",
+"tarih": "2019-03-22 17:35:09",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Slemanijpg.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Slemanijpg.jpg/330px-Slemanijpg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5616,
+"h": 3744
+},
+{
+"t": "File:A Sunset in Sulaymaniah.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Zamand Karim",
+"tarih": "2022-09-20",
+"sayfa": "https://commons.wikimedia.org/wiki/File:A_Sunset_in_Sulaymaniah.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/A_Sunset_in_Sulaymaniah.jpg/330px-A_Sunset_in_Sulaymaniah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4096,
+"h": 2854
+},
+{
+"t": "File:32. A new season of excavations. Ruins of the Sasanian Paikuli Tower, built by king Narseh, c. 293 CE. Sulaymaniyah, Iraq.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+"tarih": "2021-10-08 14:25:15",
+"sayfa": "https://commons.wikimedia.org/wiki/File:32._A_new_season_of_excavations._Ruins_of_the_Sasanian_Paikuli_Tower,_built_by_king_Narseh,_c._293_CE._Sulaymaniyah,_Iraq.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/32._A_new_season_of_excavations._Ruins_of_the_Sasanian_Paikuli_Tower%2C_built_by_king_Narseh%2C_c._293_CE._Sulaymaniyah%2C_Iraq.jpg/330px-32._A_new_season_of_excavations._Ruins_of_the_Sasanian_Paikuli_Tower%2C_built_by_king_Narseh%2C_c._293_CE._Sulaymaniyah%2C_Iraq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6016,
+"h": 4016
+},
+{
+"t": "File:Sulaymaniyah City 010.JPG",
+"lis": "Public domain",
+"lu": "",
+"yazar": "User:Zirguezi",
+"tarih": "2009-08-01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Sulaymaniyah_City_010.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Sulaymaniyah_City_010.JPG/330px-Sulaymaniyah_City_010.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3072,
+"h": 2304
+},
+{
+"t": "File:Sulaymaniyah City 006.JPG",
+"lis": "Public domain",
+"lu": "",
+"yazar": "User:Zirguezi",
+"tarih": "2009-08-01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Sulaymaniyah_City_006.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Sulaymaniyah_City_006.JPG/330px-Sulaymaniyah_City_006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3072,
+"h": 2304
+},
+{
+"t": "File:Baked brick stamped with cross. From a Christian house at Saboon Karan district, Sulaymaniyah. Kurds Heritage Museum, Sulaymaniyah, Iraqi Kurdistan.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+"tarih": "2021-06-29 11:37:48",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Baked_brick_stamped_with_cross._From_a_Christian_house_at_Saboon_Karan_district,_Sulaymaniyah._Kurds_Heritage_Museum,_Sulaymaniyah,_Iraqi_Kurdistan.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Baked_brick_stamped_with_cross._From_a_Christian_house_at_Saboon_Karan_district%2C_Sulaymaniyah._Kurds_Heritage_Museum%2C_Sulaymaniyah%2C_Iraqi_Kurdistan.jpg/330px-Baked_brick_stamped_with_cross._From_a_Christian_house_at_Saboon_Karan_district%2C_Sulaymaniyah._Kurds_Heritage_Museum%2C_Sulaymaniyah%2C_Iraqi_Kurdistan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4623,
+"h": 3412
+}
+],
+"lales": [
+{
+"t": "File:An Ezidi priest at Lalish DSF4227.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Meir Clancy",
+"tarih": "2020-12-14 16:25:24",
+"sayfa": "https://commons.wikimedia.org/wiki/File:An_Ezidi_priest_at_Lalish_DSF4227.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/An_Ezidi_priest_at_Lalish_DSF4227.jpg/330px-An_Ezidi_priest_at_Lalish_DSF4227.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6240,
+"h": 4160
+},
+{
+"t": "File:Views around Lalish 03.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Clancy",
+"tarih": "2018-08-10 13:24:15",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Views_around_Lalish_03.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Views_around_Lalish_03.jpg/330px-Views_around_Lalish_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5502,
+"h": 3668
+},
+{
+"t": "File:Views around Lalish 04.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Clancy",
+"tarih": "2018-08-10 13:25:09",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Views_around_Lalish_04.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Views_around_Lalish_04.jpg/330px-Views_around_Lalish_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5877,
+"h": 3918
+},
+{
+"t": "File:View into the courtyard at Lalish 05.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Clancy",
+"tarih": "2018-04-17 18:35:47",
+"sayfa": "https://commons.wikimedia.org/wiki/File:View_into_the_courtyard_at_Lalish_05.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/View_into_the_courtyard_at_Lalish_05.jpg/330px-View_into_the_courtyard_at_Lalish_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:Shrine of Sheikh Hassan at Lalish 15.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Clancy",
+"tarih": "2018-04-17 18:44:10",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Shrine_of_Sheikh_Hassan_at_Lalish_15.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Shrine_of_Sheikh_Hassan_at_Lalish_15.jpg/330px-Shrine_of_Sheikh_Hassan_at_Lalish_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:Details of olive oil reserves at Lalish 04.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Clancy",
+"tarih": "2018-04-17 18:35:16",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Details_of_olive_oil_reserves_at_Lalish_04.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Details_of_olive_oil_reserves_at_Lalish_04.jpg/330px-Details_of_olive_oil_reserves_at_Lalish_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:An Ezidi priest at Lalish DSF4069.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Meir Clancy",
+"tarih": "2020-12-14 16:06:31",
+"sayfa": "https://commons.wikimedia.org/wiki/File:An_Ezidi_priest_at_Lalish_DSF4069.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/An_Ezidi_priest_at_Lalish_DSF4069.jpg/330px-An_Ezidi_priest_at_Lalish_DSF4069.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5828,
+"h": 3885
+},
+{
+"t": "File:An Ezidi priest at Lalish DSF4226.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Levi Meir Clancy",
+"tarih": "2020-12-14 16:25:22",
+"sayfa": "https://commons.wikimedia.org/wiki/File:An_Ezidi_priest_at_Lalish_DSF4226.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/An_Ezidi_priest_at_Lalish_DSF4226.jpg/330px-An_Ezidi_priest_at_Lalish_DSF4226.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6240,
+"h": 4160
+}
+],
+"kamisli": [
+{
+"t": "File:Qamishli YPG Rojava.jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "Beshr Abdulhadi",
+"tarih": "2013-03-21 04:16:01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Qamishli_YPG_Rojava.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Qamishli_YPG_Rojava.jpg/330px-Qamishli_YPG_Rojava.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4000,
+"h": 3000
+},
+{
+"t": "File:Coalition forces repel attack, February 2020.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Photo by Staff Sgt. Jodi Eastham",
+"tarih": "2020-02-11 19:00:00",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Coalition_forces_repel_attack,_February_2020.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Coalition_forces_repel_attack%2C_February_2020.jpg/330px-Coalition_forces_repel_attack%2C_February_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 8256,
+"h": 5504
+},
+{
+"t": "File:شارع البريد بالقامشلي.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"yazar": "Arab Salsa",
+"tarih": "2010-06-15 12:53:37",
+"sayfa": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%85%D8%B4%D9%84%D9%8A.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%85%D8%B4%D9%84%D9%8A.JPG/330px-%D8%B4%D8%A7%D8%B1%D8%B9_%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF_%D8%A8%D8%A7%D9%84%D9%82%D8%A7%D9%85%D8%B4%D9%84%D9%8A.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2176
+},
+{
+"t": "File:Qamishli,hotels.jpg",
+"lis": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"yazar": "Bertramz",
+"tarih": "2009-10",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Qamishli,hotels.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Qamishli%2Chotels.jpg/330px-Qamishli%2Chotels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1920,
+"h": 1285
+},
+{
+"t": "File:Qamishli Stadium.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Arab Salsa",
+"tarih": "2012-05-06 14:30:39",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Qamishli_Stadium.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Qamishli_Stadium.jpg/330px-Qamishli_Stadium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 1848
+},
+{
+"t": "File:View of the border zone between Qamishli and Nusaybin.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Oystercard",
+"tarih": "22 January 2023 (acc",
+"sayfa": "https://commons.wikimedia.org/wiki/File:View_of_the_border_zone_between_Qamishli_and_Nusaybin.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/View_of_the_border_zone_between_Qamishli_and_Nusaybin.jpg/330px-View_of_the_border_zone_between_Qamishli_and_Nusaybin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4000,
+"h": 3000
+},
+{
+"t": "File:Qamishli,east.jpg",
+"lis": "CC BY 3.0",
+"lu": "https://creativecommons.org/licenses/by/3.0",
+"yazar": "Bertramz",
+"tarih": "2009-10",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Qamishli,east.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Qamishli%2Ceast.jpg/330px-Qamishli%2Ceast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1920,
+"h": 1285
+},
+{
+"t": "File:Qamishli International Airport, 2010.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Assyrianninos",
+"tarih": "18-07-2010",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Qamishli_International_Airport,_2010.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Qamishli_International_Airport%2C_2010.jpg/330px-Qamishli_International_Airport%2C_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2592,
+"h": 1944
+}
+],
+"kobani": [
+{
+"t": "File:Siege of Kobani frontline progression, from October 2014 to January 2015.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Agathocle de Syracuse",
+"tarih": "2015-01-24",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Siege_of_Kobani_frontline_progression,_from_October_2014_to_January_2015.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Siege_of_Kobani_frontline_progression%2C_from_October_2014_to_January_2015.jpg/330px-Siege_of_Kobani_frontline_progression%2C_from_October_2014_to_January_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1333,
+"h": 705
+},
+{
+"t": "File:Siege of Kobani frontline progression, from October 2014 to January 2015-ar.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Michel Bakni",
+"tarih": "2019-11-01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Siege_of_Kobani_frontline_progression,_from_October_2014_to_January_2015-ar.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Siege_of_Kobani_frontline_progression%2C_from_October_2014_to_January_2015-ar.jpg/330px-Siege_of_Kobani_frontline_progression%2C_from_October_2014_to_January_2015-ar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1333,
+"h": 705
+},
+{
+"t": "File:At the culture center.jpg",
+"lis": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"yazar": "Janet Biehl",
+"tarih": "2014-12-05 04:49:09",
+"sayfa": "https://commons.wikimedia.org/wiki/File:At_the_culture_center.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/At_the_culture_center.jpg/330px-At_the_culture_center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+},
+{
+"t": "File:US Syria Loading Operations 2019.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Staff Sgt. Joshua Hammock",
+"tarih": "2019-10-24 20:00:00",
+"sayfa": "https://commons.wikimedia.org/wiki/File:US_Syria_Loading_Operations_2019.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/US_Syria_Loading_Operations_2019.jpg/330px-US_Syria_Loading_Operations_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2048,
+"h": 1365
+},
+{
+"t": "File:Kobanê, Syria - Oct 2014.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "PersianDutchNetwork",
+"tarih": "2014-10-16 16:59:34",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Koban%C3%AA,_Syria_-_Oct_2014.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Koban%C3%AA%2C_Syria_-_Oct_2014.jpg/330px-Koban%C3%AA%2C_Syria_-_Oct_2014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2129,
+"h": 1402
+},
+{
+"t": "File:Arîn Theatre Festival in Kobanê 2022 11.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Mahmûd Balî (VOA)",
+"tarih": "2022-10-06 20:50:55",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_11.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_11.jpg/330px-Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:Arîn Theatre Festival in Kobanê 2022 3.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Mahmûd Balî (VOA)",
+"tarih": "2022-10-07 21:18:28",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_3.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_3.jpg/330px-Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:Arîn Theatre Festival in Kobanê 2022 2.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Mahmûd Balî (VOA)",
+"tarih": "2022-10-12 21:12:52",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_2.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_2.jpg/330px-Ar%C3%AEn_Theatre_Festival_in_Koban%C3%AA_2022_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+}
+],
+"halep": [
+{
+"t": "File:Citadel of Aleppo.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Memorino",
+"tarih": "2010-05-26",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Citadel_of_Aleppo.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Citadel_of_Aleppo.jpg/330px-Citadel_of_Aleppo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1709,
+"h": 836
+},
+{
+"t": "File:Aleppo Citadel 13 - Great Mosque.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-04",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_13_-_Great_Mosque.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Aleppo_Citadel_13_-_Great_Mosque.jpg/330px-Aleppo_Citadel_13_-_Great_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2916,
+"h": 2138
+},
+{
+"t": "File:Aleppo Citadel 06 - Inner gate.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-04",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_06_-_Inner_gate.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Aleppo_Citadel_06_-_Inner_gate.jpg/330px-Aleppo_Citadel_06_-_Inner_gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3338,
+"h": 2548
+},
+{
+"t": "File:Aleppo Citadel 10 - Mosque of Abraham.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-04",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_10_-_Mosque_of_Abraham.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Aleppo_Citadel_10_-_Mosque_of_Abraham.jpg/330px-Aleppo_Citadel_10_-_Mosque_of_Abraham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2560,
+"h": 1920
+},
+{
+"t": "File:Aleppo Citadel 19 - Tower.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-04",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_19_-_Tower.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Aleppo_Citadel_19_-_Tower.jpg/330px-Aleppo_Citadel_19_-_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3117,
+"h": 2308
+},
+{
+"t": "File:Aleppo Citadel 26 - Bridge.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-04",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_26_-_Bridge.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aleppo_Citadel_26_-_Bridge.jpg/330px-Aleppo_Citadel_26_-_Bridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3456,
+"h": 2592
+},
+{
+"t": "File:Aleppo Citadel 03 - Bastion.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-04",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_03_-_Bastion.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Aleppo_Citadel_03_-_Bastion.jpg/330px-Aleppo_Citadel_03_-_Bastion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2906,
+"h": 1802
+},
+{
+"t": "File:Aleppo Citadel 07 - Inner gate.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-04",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_07_-_Inner_gate.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Aleppo_Citadel_07_-_Inner_gate.jpg/330px-Aleppo_Citadel_07_-_Inner_gate.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2927,
+"h": 1998
+}
+],
+"sam": [
+{
+"t": "File:Syria, Panorama of Damascus city.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Vyacheslav Argenberg",
+"tarih": "2008-08-16 18:06:27",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Syria,_Panorama_of_Damascus_city.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Syria%2C_Panorama_of_Damascus_city.jpg/330px-Syria%2C_Panorama_of_Damascus_city.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4000,
+"h": 2248
+},
+{
+"t": "File:Damascus, Syria, Panorama at sunset.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Vyacheslav Argenberg",
+"tarih": "2008-08-16 18:00:55",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Damascus,_Syria,_Panorama_at_sunset.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Damascus%2C_Syria%2C_Panorama_at_sunset.jpg/330px-Damascus%2C_Syria%2C_Panorama_at_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4000,
+"h": 2248
+},
+{
+"t": "File:Syria, Panorama of Damascus at sunset.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Vyacheslav Argenberg",
+"tarih": "2008-08-16 18:06:57",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Syria,_Panorama_of_Damascus_at_sunset.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Syria%2C_Panorama_of_Damascus_at_sunset.jpg/330px-Syria%2C_Panorama_of_Damascus_at_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4000,
+"h": 2248
+},
+{
+"t": "File:October war panorama.jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "watchsmart",
+"tarih": "2007-09-27",
+"sayfa": "https://commons.wikimedia.org/wiki/File:October_war_panorama.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/October_war_panorama.jpg/330px-October_war_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3072,
+"h": 2304
+},
+{
+"t": "File:Damascus by night.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "http://creativecommons.org/licenses/by-sa/3.0/",
+"yazar": "",
+"tarih": "",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Damascus_by_night.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Damascus_by_night.JPG/330px-Damascus_by_night.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1280,
+"h": 853
+},
+{
+"t": "File:View of Damascus 02.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-08",
+"sayfa": "https://commons.wikimedia.org/wiki/File:View_of_Damascus_02.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/View_of_Damascus_02.jpg/330px-View_of_Damascus_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3375,
+"h": 2234
+},
+{
+"t": "File:View of Damascus 01.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Bernard Gagnon",
+"tarih": "2010-04-08",
+"sayfa": "https://commons.wikimedia.org/wiki/File:View_of_Damascus_01.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/View_of_Damascus_01.jpg/330px-View_of_Damascus_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3456,
+"h": 2592
+},
+{
+"t": "File:Damascus. Panorama in 2 sections of Damascus from Ommayade Hotel. Meidan Square in foreground LOC matpc.00591.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Matson Collection",
+"tarih": "between 1940 and 194",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Damascus._Panorama_in_2_sections_of_Damascus_from_Ommayade_Hotel._Meidan_Square_in_foreground_LOC_matpc.00591.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Damascus._Panorama_in_2_sections_of_Damascus_from_Ommayade_Hotel._Meidan_Square_in_foreground_LOC_matpc.00591.jpg/330px-Damascus._Panorama_in_2_sections_of_Damascus_from_Ommayade_Hotel._Meidan_Square_in_foreground_LOC_matpc.00591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5134,
+"h": 3908
+}
+],
+"iran": [
+{
+"t": "File:Bobby Sands Street in Tehran 5.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Orijentolog",
+"tarih": "Taken on 30 August 2",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Bobby_Sands_Street_in_Tehran_5.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Bobby_Sands_Street_in_Tehran_5.jpg/330px-Bobby_Sands_Street_in_Tehran_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+},
+{
+"t": "File:Bobby Sands Street in Tehran 3.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Orijentolog",
+"tarih": "Taken on 30 August 2",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Bobby_Sands_Street_in_Tehran_3.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bobby_Sands_Street_in_Tehran_3.jpg/330px-Bobby_Sands_Street_in_Tehran_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+},
+{
+"t": "File:Bobby Sands Street in Tehran 1.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Orijentolog",
+"tarih": "Taken on 30 August 2",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Bobby_Sands_Street_in_Tehran_1.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bobby_Sands_Street_in_Tehran_1.jpg/330px-Bobby_Sands_Street_in_Tehran_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+},
+{
+"t": "File:Bobby Sands Street in Tehran 2.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Orijentolog",
+"tarih": "Taken on 30 August 2",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Bobby_Sands_Street_in_Tehran_2.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bobby_Sands_Street_in_Tehran_2.jpg/330px-Bobby_Sands_Street_in_Tehran_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+},
+{
+"t": "File:AmirKabir street in Tehran.jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "Ivan Mlinaric from Slovenia",
+"tarih": "2007-12-01 10:51",
+"sayfa": "https://commons.wikimedia.org/wiki/File:AmirKabir_street_in_Tehran.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/AmirKabir_street_in_Tehran.jpg/330px-AmirKabir_street_in_Tehran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2816,
+"h": 2112
+},
+{
+"t": "File:30 Tir street in Tehran 2019 by Mardetanha (75).jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Mardetanha",
+"tarih": "Taken on 15 December",
+"sayfa": "https://commons.wikimedia.org/wiki/File:30_Tir_street_in_Tehran_2019_by_Mardetanha_(75).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/30_Tir_street_in_Tehran_2019_by_Mardetanha_%2875%29.jpg/330px-30_Tir_street_in_Tehran_2019_by_Mardetanha_%2875%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:30 Tir street in Tehran 2019 by Mardetanha (76).jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Mardetanha",
+"tarih": "Taken on 15 December",
+"sayfa": "https://commons.wikimedia.org/wiki/File:30_Tir_street_in_Tehran_2019_by_Mardetanha_(76).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/30_Tir_street_in_Tehran_2019_by_Mardetanha_%2876%29.jpg/330px-30_Tir_street_in_Tehran_2019_by_Mardetanha_%2876%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:30 Tir street in Tehran 2019 by Mardetanha (77).jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Mardetanha",
+"tarih": "Taken on 15 December",
+"sayfa": "https://commons.wikimedia.org/wiki/File:30_Tir_street_in_Tehran_2019_by_Mardetanha_(77).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/30_Tir_street_in_Tehran_2019_by_Mardetanha_%2877%29.jpg/330px-30_Tir_street_in_Tehran_2019_by_Mardetanha_%2877%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+}
+],
+"kiev": [],
+"washington": [
+{
+"t": "File:WhiteHouseSouthFacade.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "This image or media was taken or created by Matt H. Wade . To see his entire portfolio, cl",
+"tarih": "Taken on 26 May 2006",
+"sayfa": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacade.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/WhiteHouseSouthFacade.JPG/330px-WhiteHouseSouthFacade.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1614,
+"h": 1196
+},
+{
+"t": "File:2026-10-12 White House from the Washington Monument 11-26-22.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "G. Edward Johnson",
+"tarih": "Taken on 12 October ",
+"sayfa": "https://commons.wikimedia.org/wiki/File:2026-10-12_White_House_from_the_Washington_Monument_11-26-22.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2026-10-12_White_House_from_the_Washington_Monument_11-26-22.jpg/330px-2026-10-12_White_House_from_the_Washington_Monument_11-26-22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 8256,
+"h": 5504
+},
+{
+"t": "File:The White House, Washington DC (August 2015).jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Vintage Fan 5678",
+"tarih": "2015-08-01 17:07:44",
+"sayfa": "https://commons.wikimedia.org/wiki/File:The_White_House,_Washington_DC_(August_2015).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/The_White_House%2C_Washington_DC_%28August_2015%29.jpg/330px-The_White_House%2C_Washington_DC_%28August_2015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4896,
+"h": 3672
+},
+{
+"t": "File:2026-07-10 construction at the White House Washington DC 11-41-59 1.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "G. Edward Johnson",
+"tarih": "Taken on 10 July 202",
+"sayfa": "https://commons.wikimedia.org/wiki/File:2026-07-10_construction_at_the_White_House_Washington_DC_11-41-59_1.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/2026-07-10_construction_at_the_White_House_Washington_DC_11-41-59_1.jpg/330px-2026-07-10_construction_at_the_White_House_Washington_DC_11-41-59_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 8256,
+"h": 5504
+},
+{
+"t": "File:2026-07-10 helipad construction White House Washington DC 11-41-39.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "G. Edward Johnson",
+"tarih": "Taken on 10 July 202",
+"sayfa": "https://commons.wikimedia.org/wiki/File:2026-07-10_helipad_construction_White_House_Washington_DC_11-41-39.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2026-07-10_helipad_construction_White_House_Washington_DC_11-41-39.jpg/330px-2026-07-10_helipad_construction_White_House_Washington_DC_11-41-39.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6931,
+"h": 4621
+},
+{
+"t": "File:The White House North Portico in Washington, D.C.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Harrison Keely",
+"tarih": "2023-10-10 12:11:18",
+"sayfa": "https://commons.wikimedia.org/wiki/File:The_White_House_North_Portico_in_Washington,_D.C.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/The_White_House_North_Portico_in_Washington%2C_D.C.jpg/330px-The_White_House_North_Portico_in_Washington%2C_D.C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4032,
+"h": 3024
+},
+{
+"t": "File:2026-09-09 construction at the White House Washington DC 12-38-13.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "G. Edward Johnson",
+"tarih": "Taken on 9 September",
+"sayfa": "https://commons.wikimedia.org/wiki/File:2026-09-09_construction_at_the_White_House_Washington_DC_12-38-13.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2026-09-09_construction_at_the_White_House_Washington_DC_12-38-13.jpg/330px-2026-09-09_construction_at_the_White_House_Washington_DC_12-38-13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 8256,
+"h": 5504
+},
+{
+"t": "File:2026-09-09 helipad construction White House Washington DC 12-33-53.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "G. Edward Johnson",
+"tarih": "Taken on 9 September",
+"sayfa": "https://commons.wikimedia.org/wiki/File:2026-09-09_helipad_construction_White_House_Washington_DC_12-33-53.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/2026-09-09_helipad_construction_White_House_Washington_DC_12-33-53.jpg/330px-2026-09-09_helipad_construction_White_House_Washington_DC_12-33-53.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 7507,
+"h": 5005
+}
+],
+"kongre": [
+{
+"t": "File:US Capitol west side.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Martin Falbisoner",
+"tarih": "2013-09-05 15:28:36",
+"sayfa": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/US_Capitol_west_side.JPG/330px-US_Capitol_west_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3865,
+"h": 2000
+},
+{
+"t": "File:US Capitol east side.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Martin Falbisoner",
+"tarih": "2013-09-02 08:01:49",
+"sayfa": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/330px-US_Capitol_east_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4515,
+"h": 2397
+},
+{
+"t": "File:Capitol at Dusk 2.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Martin Falbisoner",
+"tarih": "2013-09-03 20:06:45",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/330px-Capitol_at_Dusk_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5152,
+"h": 2585
+},
+{
+"t": "File:US Capitol 1814c.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "George Munger",
+"tarih": "1814",
+"sayfa": "https://commons.wikimedia.org/wiki/File:US_Capitol_1814c.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/US_Capitol_1814c.jpg/330px-US_Capitol_1814c.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4729,
+"h": 2774
+},
+{
+"t": "File:2021 storming of the United States Capitol DSC09254-2 (50820534063) (retouched).jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "Tyler Merbler from USA",
+"tarih": "2021-01-06 02:45:15",
+"sayfa": "https://commons.wikimedia.org/wiki/File:2021_storming_of_the_United_States_Capitol_DSC09254-2_(50820534063)_(retouched).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg/330px-2021_storming_of_the_United_States_Capitol_DSC09254-2_%2850820534063%29_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4887,
+"h": 2998
+},
+{
+"t": "File:Official Program Woman Suffrage Procession - March 3, 1913.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Adam Cuerden",
+"tarih": "1913",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Official_Program_Woman_Suffrage_Procession_-_March_3,_1913.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Official_Program_Woman_Suffrage_Procession_-_March_3%2C_1913.jpg/330px-Official_Program_Woman_Suffrage_Procession_-_March_3%2C_1913.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3753,
+"h": 2758
+},
+{
+"t": "File:US Capitol and Grant Memorial.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Martin Falbisoner",
+"tarih": "Taken on 5 September",
+"sayfa": "https://commons.wikimedia.org/wiki/File:US_Capitol_and_Grant_Memorial.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/US_Capitol_and_Grant_Memorial.JPG/330px-US_Capitol_and_Grant_Memorial.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4491,
+"h": 2372
+},
+{
+"t": "File:California State Capitol (top), NW view up.jpg",
+"lis": "Public domain",
+"lu": "",
+"yazar": "Photograph: Radomianin",
+"tarih": "Taken on 20 March 20",
+"sayfa": "https://commons.wikimedia.org/wiki/File:California_State_Capitol_(top),_NW_view_up.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/California_State_Capitol_%28top%29%2C_NW_view_up.jpg/330px-California_State_Capitol_%28top%29%2C_NW_view_up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5483,
+"h": 3427
+}
+],
+"newyork": [],
+"hongkong": [
+{
+"t": "File:Hong Kong skyscrapers in a night of typhoon.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Wilfredo Rodríguez (Wilfredor)",
+"tarih": "2013-08-16 20:19:21",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Hong_Kong_skyscrapers_in_a_night_of_typhoon.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Hong_Kong_skyscrapers_in_a_night_of_typhoon.jpg/330px-Hong_Kong_skyscrapers_in_a_night_of_typhoon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2300,
+"h": 1528
+},
+{
+"t": "File:International Commerce Centre on Victoria Harbour.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Wilfredo Rodríguez (Wilfredor)",
+"tarih": "2013-08-16 20:29:40",
+"sayfa": "https://commons.wikimedia.org/wiki/File:International_Commerce_Centre_on_Victoria_Harbour.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/International_Commerce_Centre_on_Victoria_Harbour.jpg/330px-International_Commerce_Centre_on_Victoria_Harbour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3500,
+"h": 2045
+},
+{
+"t": "File:Kowloon Waterfront, Hong Kong, 2013-08-09, DD 05.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Diego Delso",
+"tarih": "2013-08-09 17:21:01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Kowloon_Waterfront,_Hong_Kong,_2013-08-09,_DD_05.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Kowloon_Waterfront%2C_Hong_Kong%2C_2013-08-09%2C_DD_05.jpg/330px-Kowloon_Waterfront%2C_Hong_Kong%2C_2013-08-09%2C_DD_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5261,
+"h": 3446
+},
+{
+"t": "File:Hong Kong Island Skyline 2009.jpg",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "WiNG",
+"tarih": "2009-06-20",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Island_Skyline_2009.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Hong_Kong_Island_Skyline_2009.jpg/330px-Hong_Kong_Island_Skyline_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2256,
+"h": 1269
+},
+{
+"t": "File:Vista del Puerto de Victoria desde Sky100, Hong Kong, 2013-08-09, DD 10.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Diego Delso",
+"tarih": "2013-08-09 19:21:39",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Vista_del_Puerto_de_Victoria_desde_Sky100,_Hong_Kong,_2013-08-09,_DD_10.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vista_del_Puerto_de_Victoria_desde_Sky100%2C_Hong_Kong%2C_2013-08-09%2C_DD_10.JPG/330px-Vista_del_Puerto_de_Victoria_desde_Sky100%2C_Hong_Kong%2C_2013-08-09%2C_DD_10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5011,
+"h": 3326
+},
+{
+"t": "File:Hong Kong (26379549654).jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "Kārlis Dambrāns from Latvia",
+"tarih": "2015-11-09 16:08",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Hong_Kong_(26379549654).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hong_Kong_%2826379549654%29.jpg/330px-Hong_Kong_%2826379549654%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4717,
+"h": 3145
+},
+{
+"t": "File:Duck ling ship hong kong.jpg",
+"lis": "CC BY-SA 3.0 de",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"yazar": "Arne Müseler",
+"tarih": "2016-07-11",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Duck_ling_ship_hong_kong.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Duck_ling_ship_hong_kong.jpg/330px-Duck_ling_ship_hong_kong.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5156,
+"h": 3437
+},
+{
+"t": "File:Victoria Harbour skyscrapers.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Wilfredo Rodríguez (Wilfredor)",
+"tarih": "2013-08-08 07:22:53",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Victoria_Harbour_skyscrapers.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Victoria_Harbour_skyscrapers.jpg/330px-Victoria_Harbour_skyscrapers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2000,
+"h": 1329
+}
+],
+"londra": [
+{
+"t": "File:Palace of Westminster from the dome on Methodist Central Hall.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Colin",
+"tarih": "2014-09-21 16:12:35",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg/330px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 7888,
+"h": 5259
+},
+{
+"t": "File:Palace of Westminster from the dome on Methodist Central Hall - 1000 piece jigsaw puzzle.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Colin",
+"tarih": "2022-02-24 14:54:55",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall_-_1000_piece_jigsaw_puzzle.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall_-_1000_piece_jigsaw_puzzle.jpg/330px-Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall_-_1000_piece_jigsaw_puzzle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4380,
+"h": 3269
+},
+{
+"t": "File:At London 2025 566 - Westminster Bridge with Palace of Westminster .jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Photograph by Mike Peel ( www.mikepeel.net ).",
+"tarih": "2025-09-01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:At_London_2025_566_-_Westminster_Bridge_with_Palace_of_Westminster_.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/At_London_2025_566_-_Westminster_Bridge_with_Palace_of_Westminster_.jpg/330px-At_London_2025_566_-_Westminster_Bridge_with_Palace_of_Westminster_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6960,
+"h": 4640
+},
+{
+"t": "File:At London 2025 569 - Westminster Bridge with Palace of Westminster.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Photograph by Mike Peel ( www.mikepeel.net ).",
+"tarih": "2025-09-01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:At_London_2025_569_-_Westminster_Bridge_with_Palace_of_Westminster.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/At_London_2025_569_-_Westminster_Bridge_with_Palace_of_Westminster.jpg/330px-At_London_2025_569_-_Westminster_Bridge_with_Palace_of_Westminster.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6960,
+"h": 4640
+},
+{
+"t": "File:London, Palace of Westminster -- 2016 -- 4800.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Dietmar Rabich",
+"tarih": "Taken on 10 October ",
+"sayfa": "https://commons.wikimedia.org/wiki/File:London,_Palace_of_Westminster_--_2016_--_4800.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/London%2C_Palace_of_Westminster_--_2016_--_4800.jpg/330px-London%2C_Palace_of_Westminster_--_2016_--_4800.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5348,
+"h": 3008
+},
+{
+"t": "File:Palace of Westminster London 2023 01.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Julian Herzog ( Website )",
+"tarih": "2023-11-17 12:53:15",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_London_2023_01.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Palace_of_Westminster_London_2023_01.jpg/330px-Palace_of_Westminster_London_2023_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5333,
+"h": 3560
+},
+{
+"t": "File:Palace of Westminster seen from the north bank of the Thames, London.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Christian David",
+"tarih": "2026-07-17 14:47:31",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_seen_from_the_north_bank_of_the_Thames,_London.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Palace_of_Westminster_seen_from_the_north_bank_of_the_Thames%2C_London.jpg/330px-Palace_of_Westminster_seen_from_the_north_bank_of_the_Thames%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 12233,
+"h": 6881
+},
+{
+"t": "File:Palacio de Westminster, Londres, Inglaterra, 2022-11-23, DD 82-84 HDR.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Diego Delso",
+"tarih": "2022-11-23 19:47:19",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Palacio_de_Westminster,_Londres,_Inglaterra,_2022-11-23,_DD_82-84_HDR.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Palacio_de_Westminster%2C_Londres%2C_Inglaterra%2C_2022-11-23%2C_DD_82-84_HDR.jpg/330px-Palacio_de_Westminster%2C_Londres%2C_Inglaterra%2C_2022-11-23%2C_DD_82-84_HDR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 7532,
+"h": 4157
+}
+],
+"bruksel": [
+{
+"t": "File:Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "EmDee",
+"tarih": "2019-09-14 14:06:31",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg/330px-Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5180,
+"h": 2894
+},
+{
+"t": "File:Berlaymont buildingbryssels2010frontside.JPG",
+"lis": "CC BY-SA 3.0",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0",
+"yazar": "Paasikivi",
+"tarih": "2010-03-05 19:37:17",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Berlaymont_buildingbryssels2010frontside.JPG",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Berlaymont_buildingbryssels2010frontside.JPG/330px-Berlaymont_buildingbryssels2010frontside.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1220,
+"h": 874
+},
+{
+"t": "File:European Commission headquarters, The Berlaymont Building, Brussels, Belgium ( Ank Kumar, Infosys Limited ).jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Ank Kumar",
+"tarih": "2015-03-07 15:16:37",
+"sayfa": "https://commons.wikimedia.org/wiki/File:European_Commission_headquarters,_The_Berlaymont_Building,_Brussels,_Belgium_(_Ank_Kumar,_Infosys_Limited_).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/European_Commission_headquarters%2C_The_Berlaymont_Building%2C_Brussels%2C_Belgium_%28_Ank_Kumar%2C_Infosys_Limited_%29.jpg/330px-European_Commission_headquarters%2C_The_Berlaymont_Building%2C_Brussels%2C_Belgium_%28_Ank_Kumar%2C_Infosys_Limited_%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1958,
+"h": 1306
+},
+{
+"t": "File:Berlaymont building Brussels.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "KenSwe72",
+"tarih": "2017-05-14 13:47:48",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Berlaymont_building_Brussels.jpg/330px-Berlaymont_building_Brussels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3840,
+"h": 2160
+},
+{
+"t": "File:Berlaymont building 2015.jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "Andersen Pecorone",
+"tarih": "2015-03-08 12:27:46",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2015.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Berlaymont_building_2015.jpg/330px-Berlaymont_building_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5072,
+"h": 3381
+},
+{
+"t": "File:Berlaymont building 2024.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Cbliu",
+"tarih": "2024-08-11 20:38:08",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_2024.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Berlaymont_building_2024.jpg/330px-Berlaymont_building_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4032,
+"h": 3024
+},
+{
+"t": "File:Bruxelles - Commission Européenne Berlaymont (23191436909).jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "Fred Romero from Paris, France",
+"tarih": "Taken on 13 June 201",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_(23191436909).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_%2823191436909%29.jpg/330px-Bruxelles_-_Commission_Europ%C3%A9enne_Berlaymont_%2823191436909%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5184,
+"h": 3456
+},
+{
+"t": "File:Berlaymont building lit in French colours after 2016 Nice attack (4).jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Etienne Ansotte",
+"tarih": "2016-01-27 02:15:43",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Berlaymont_building_lit_in_French_colours_after_2016_Nice_attack_(4).jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Berlaymont_building_lit_in_French_colours_after_2016_Nice_attack_%284%29.jpg/330px-Berlaymont_building_lit_in_French_colours_after_2016_Nice_attack_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5472,
+"h": 3648
+}
+],
+"petrol": [
+{
+"t": "File:Brunei Pumpjack-2.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "DeltaSquad833",
+"tarih": "2020-10-11",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Brunei_Pumpjack-2.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Brunei_Pumpjack-2.jpg/330px-Brunei_Pumpjack-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3814,
+"h": 2860
+},
+{
+"t": "File:Brunei Pumpjack-1.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "DeltaSquad833",
+"tarih": "2020-10-11",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Brunei_Pumpjack-1.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Brunei_Pumpjack-1.jpg/330px-Brunei_Pumpjack-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4032,
+"h": 3024
+},
+{
+"t": "File:Chevalets de pompage (pumpjack) à Vialer.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Hugo LUC",
+"tarih": "2025-03-16",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Chevalets_de_pompage_(pumpjack)_%C3%A0_Vialer.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Chevalets_de_pompage_%28pumpjack%29_%C3%A0_Vialer.jpg/330px-Chevalets_de_pompage_%28pumpjack%29_%C3%A0_Vialer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3519,
+"h": 2639
+},
+{
+"t": "File:Oil pumpjack in the Permian Basin.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Quintin Soloviev",
+"tarih": "2026-03-04 11:42:05",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Oil_pumpjack_in_the_Permian_Basin.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Oil_pumpjack_in_the_Permian_Basin.jpg/330px-Oil_pumpjack_in_the_Permian_Basin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 12288,
+"h": 8192
+},
+{
+"t": "File:Pumpjack at Sahuan Donglu 20240427095807.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "TurnOnTheNight",
+"tarih": "2024-04-27 09:58:07",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Pumpjack_at_Sahuan_Donglu_20240427095807.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Pumpjack_at_Sahuan_Donglu_20240427095807.jpg/330px-Pumpjack_at_Sahuan_Donglu_20240427095807.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 6000,
+"h": 4000
+},
+{
+"t": "File:Pumpjack with railways in Daqing 20240427092643.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "TurnOnTheNight",
+"tarih": "2024-04-27 09:26:43",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Pumpjack_with_railways_in_Daqing_20240427092643.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Pumpjack_with_railways_in_Daqing_20240427092643.jpg/330px-Pumpjack_with_railways_in_Daqing_20240427092643.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5668,
+"h": 3779
+},
+{
+"t": "File:Pumpjack next to Daqing Bus Terminus 20240427163016.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "TurnOnTheNight",
+"tarih": "2024-04-27 16:30:16",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Pumpjack_next_to_Daqing_Bus_Terminus_20240427163016.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Pumpjack_next_to_Daqing_Bus_Terminus_20240427163016.jpg/330px-Pumpjack_next_to_Daqing_Bus_Terminus_20240427163016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4892,
+"h": 3261
+},
+{
+"t": "File:Pumpjack in Daqing E-Commerce Industrial Park 20240427134002.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "TurnOnTheNight",
+"tarih": "2024-04-27 13:40:02",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Pumpjack_in_Daqing_E-Commerce_Industrial_Park_20240427134002.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Pumpjack_in_Daqing_E-Commerce_Industrial_Park_20240427134002.jpg/330px-Pumpjack_in_Daqing_E-Commerce_Industrial_Park_20240427134002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5872,
+"h": 3915
+}
+],
+"elektrik": [
+{
+"t": "File:Transmission towers at sunset in East Texas.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Matthew T Rader",
+"tarih": "2007-12-23 15:37:34",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Transmission_towers_at_sunset_in_East_Texas.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Transmission_towers_at_sunset_in_East_Texas.jpg/330px-Transmission_towers_at_sunset_in_East_Texas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1832,
+"h": 1222
+},
+{
+"t": "File:Raitersaich SK DSC 0028.jpg",
+"lis": "CC BY-SA 3.0 de",
+"lu": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+"yazar": "Simon Koopmann",
+"tarih": "2009-05-23",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Raitersaich_SK_DSC_0028.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Raitersaich_SK_DSC_0028.jpg/330px-Raitersaich_SK_DSC_0028.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4193,
+"h": 2785
+},
+{
+"t": "File:Electricity pylons, sunset 05.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Novoklimov",
+"tarih": "2007-01-20 16:12:47",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_sunset_05.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Electricity_pylons%2C_sunset_05.jpg/330px-Electricity_pylons%2C_sunset_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2592,
+"h": 1944
+},
+{
+"t": "File:Electricity pylons, sunset 01.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Novoklimov",
+"tarih": "2007-01-20 16:16:53",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_sunset_01.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Electricity_pylons%2C_sunset_01.jpg/330px-Electricity_pylons%2C_sunset_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2592,
+"h": 1944
+},
+{
+"t": "File:Electricity pylons, sunset 03.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Novoklimov",
+"tarih": "2007-01-20 16:14:13",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_sunset_03.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Electricity_pylons%2C_sunset_03.jpg/330px-Electricity_pylons%2C_sunset_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2592,
+"h": 1944
+},
+{
+"t": "File:Electricity pylons, sunset 02.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Novoklimov",
+"tarih": "2007-01-20 16:16:43",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_sunset_02.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Electricity_pylons%2C_sunset_02.jpg/330px-Electricity_pylons%2C_sunset_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2592,
+"h": 1944
+},
+{
+"t": "File:Electricity pylons, Ukraine 175.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Novoklimov",
+"tarih": "2006-05-27 13:10:30",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_Ukraine_175.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Electricity_pylons%2C_Ukraine_175.jpg/330px-Electricity_pylons%2C_Ukraine_175.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2592,
+"h": 1944
+},
+{
+"t": "File:Electricity pylons, Ukraine 50.jpg",
+"lis": "CC0",
+"lu": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"yazar": "Novoklimov",
+"tarih": "2007-01-27 11:42:59",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Electricity_pylons,_Ukraine_50.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Electricity_pylons%2C_Ukraine_50.jpg/330px-Electricity_pylons%2C_Ukraine_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 2592,
+"h": 1944
+}
+],
+"hastane": [
+{
+"t": "File:'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "William Simpson (artist, 1823–1899)\n E. Walker (lithographer, lifespan unknown, working fo",
+"tarih": "\"Published April 21 ",
+"sayfa": "https://commons.wikimedia.org/wiki/File:%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration,_cropped.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration%2C_cropped.jpg/330px-%27One_of_the_wards_in_the_hospital_at_Scutari%27._Wellcome_M0007724_-_restoration%2C_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3970,
+"h": 2609
+},
+{
+"t": "File:Former Hospital Ward, Cloncurry, built 1910s.jpg",
+"lis": "CC BY 4.0",
+"lu": "https://creativecommons.org/licenses/by/4.0",
+"yazar": "Unknown author Unknown author",
+"tarih": "Unknown date",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Former_Hospital_Ward,_Cloncurry,_built_1910s.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Former_Hospital_Ward%2C_Cloncurry%2C_built_1910s.jpg/330px-Former_Hospital_Ward%2C_Cloncurry%2C_built_1910s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1400,
+"h": 929
+},
+{
+"t": "File:Sanfine International Hospital Ward 01.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "Wnkwdy",
+"tarih": "2019-07-01",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Sanfine_International_Hospital_Ward_01.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Sanfine_International_Hospital_Ward_01.jpg/330px-Sanfine_International_Hospital_Ward_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4032,
+"h": 3024
+},
+{
+"t": "File:Belize City Hospital Childrens Ward 1975 01.jpg",
+"lis": "CC BY-SA 2.5",
+"lu": "https://creativecommons.org/licenses/by-sa/2.5",
+"yazar": "per source. Please credit \"Family photos of Infrogmation\".",
+"tarih": "1975",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Belize_City_Hospital_Childrens_Ward_1975_01.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Belize_City_Hospital_Childrens_Ward_1975_01.jpg/330px-Belize_City_Hospital_Childrens_Ward_1975_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 5271,
+"h": 4159
+},
+{
+"t": "File:Former Ward 15, Dykebar Hospital - geograph.org.uk - 7423621.jpg",
+"lis": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"yazar": "Richard Sutcliffe",
+"tarih": "2023-03-02",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Former_Ward_15,_Dykebar_Hospital_-_geograph.org.uk_-_7423621.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Former_Ward_15%2C_Dykebar_Hospital_-_geograph.org.uk_-_7423621.jpg/330px-Former_Ward_15%2C_Dykebar_Hospital_-_geograph.org.uk_-_7423621.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1600,
+"h": 1139
+},
+{
+"t": "File:Hospital, operation ward.jpg",
+"lis": "CC BY 2.0",
+"lu": "https://creativecommons.org/licenses/by/2.0",
+"yazar": "Family News Service",
+"tarih": "2024-01-24 09:16:55",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Hospital,_operation_ward.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Hospital%2C_operation_ward.jpg/330px-Hospital%2C_operation_ward.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 1920,
+"h": 1280
+},
+{
+"t": "File:Aisha Hospital VIP Ward.jpg",
+"lis": "CC BY-SA 4.0",
+"lu": "https://creativecommons.org/licenses/by-sa/4.0",
+"yazar": "SA twenty",
+"tarih": "2026-06-26 18:17:59",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Aisha_Hospital_VIP_Ward.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Aisha_Hospital_VIP_Ward.jpg/330px-Aisha_Hospital_VIP_Ward.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 4000,
+"h": 3000
+},
+{
+"t": "File:Victoria Ward - Bedford Hospital - geograph.org.uk - 4741461.jpg",
+"lis": "CC BY-SA 2.0",
+"lu": "https://creativecommons.org/licenses/by-sa/2.0",
+"yazar": "M J Richardson",
+"tarih": "2015-11-16",
+"sayfa": "https://commons.wikimedia.org/wiki/File:Victoria_Ward_-_Bedford_Hospital_-_geograph.org.uk_-_4741461.jpg",
+"kucuk": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Victoria_Ward_-_Bedford_Hospital_-_geograph.org.uk_-_4741461.jpg/330px-Victoria_Ward_-_Bedford_Hospital_-_geograph.org.uk_-_4741461.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+"w": 3264,
+"h": 2448
+}
+],
+"bilgisayar": []
 }
